@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jayson L. Balacuit | Virtual Assistant & IT Specialist</title>
+    <!-- Favicon referencing the provided banner image -->
+    <link rel="icon" type="image/jpeg" href="for web site.jpg">
+    <style>
+        /* Global Styles & Theme */
+        :root {
+            --primary-black: #0d0d0d;
+            --secondary-black: #1a1a1a;
+            --primary-gold: #FFD700;
+            --secondary-gold: #B8860B;
+            --text-light: #fdfbf7;
+            --text-dim: #cccccc;
+        }
+
+        body {
+            background-color: var(--primary-black);
+            color: var(--text-light);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Header / Hero Section */
+        header {
+            background: linear-gradient(135deg, #000000 40%, #2c2400 100%);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 4px solid var(--primary-gold);
+            box-shadow: 0 4px 15px rgba(255, 215, 0, 0.15);
+        }
+
+        header h1 {
+            color: var(--primary-gold);
+            margin: 0;
+            font-size: 3em;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        header p.tagline {
+            color: var(--text-dim);
+            font-size: 1.3em;
+            margin-top: 10px;
+            margin-bottom: 30px;
+        }
+
+        .banner-img {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 8px;
+            border: 2px solid var(--secondary-gold);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        /* Section Styling */
+        .section {
+            background-color: var(--secondary-black);
+            margin-bottom: 40px;
+            padding: 30px 40px;
+            border-radius: 12px;
+            border-left: 6px solid var(--primary-gold);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+            transition: transform 0.3s ease;
+        }
+        
+        .section:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: var(--primary-gold);
+            border-bottom: 2px solid var(--secondary-gold);
+            display: inline-block;
+            padding-bottom: 8px;
+            margin-top: 0;
+            font-size: 2em;
+        }
+
+        h3 {
+            color: #e6c200;
+            margin-top: 25px;
+            font-size: 1.3em;
+        }
+
+        /* About Section Layout */
+        .about-grid {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+            font-size: 1.1em;
+        }
+
+        .about-text strong {
+            color: var(--primary-gold);
+        }
+
+        .about-image {
+            flex-basis: 350px;
+            text-align: center;
+        }
+
+        .about-image img {
+            width: 100%;
+            max-width: 320px;
+            border-radius: 12px;
+            border: 3px solid var(--primary-gold);
+            box-shadow: 0 8px 16px rgba(255, 215, 0, 0.2);
+        }
+
+        /* Skills Tags */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            list-style: none;
+            padding: 0;
+            margin-top: 15px;
+        }
+
+        .skills-list li {
+            background-color: var(--primary-gold);
+            color: var(--primary-black);
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 0.95em;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.3);
+            transition: background-color 0.2s ease;
+        }
+        
+        .skills-list li:hover {
+            background-color: #ffea75;
+            cursor: default;
+        }
+
+        /* Experience & Education styling */
+        .timeline-item {
+            margin-bottom: 25px;
+        }
+        .timeline-item h4 {
+            margin: 0 0 5px 0;
+            font-size: 1.2em;
+            color: var(--text-light);
+        }
+        .timeline-item .meta {
+            font-style: italic;
+            color: var(--primary-gold);
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Contact Details */
+        .contact-info p {
+            font-size: 1.2em;
+            margin: 15px 0;
+        }
+        
+        a {
+            color: var(--primary-gold);
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: #ffea75;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: #050505;
+            border-top: 1px solid #333;
+            color: #777;
+            margin-top: 60px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.2em; }
+            .about-grid { flex-direction: column-reverse; text-align: center; }
+            .section { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Jayson L. Balacuit</h1>
+        <p class="tagline">Resourceful Virtual Assistant & IT Specialist</p>
+        <img src="for web site.jpg" alt="Jayson Balacuit Banner" class="banner-img">
+    </header>
+
+    <div class="container">
+        
+        <!-- ABOUT SECTION -->
+        <div class="section" id="about">
+            <h2>About Me & My Niche</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>Hello! I am a resourceful and detail-oriented <strong>Virtual Assistant</strong> with a Bachelor of Science in Information Technology. My professional niche lies at the intersection of dependable administrative organization and technical agility.</p>
+                    <p>I offer a strong combination of administrative support capabilities, technical troubleshooting, and digital marketing foundations. Highly adaptable and a fast learner, I am eager to leverage my IT expertise to streamline your online operations, manage social media channels, and provide comprehensive remote support so your business can thrive.</p>
+                </div>
+                <div class="about-image">
+                    <!-- Using one of the provided full-body photos -->
+                    <img src="ChatGPT Image Jul 2, 2026, 02_52_11 PM.png" alt="Jayson L. Balacuit Professional Shot">
+                </div>
+            </div>
+        </div>
+
+        <!-- SKILLS SECTION -->
+        <div class="section" id="skills">
+            <h2>Core Competencies</h2>
+            
+            <h3>Virtual Assistance & Administration</h3>
+            <ul class="skills-list">
+                <li>Data Entry</li>
+                <li>Email & Calendar Management</li>
+                <li>File Organization</li>
+                <li>Microsoft Office Suite (Word, Excel, PowerPoint)</li>
+            </ul>
+
+            <h3>IT & Programming Value</h3>
+            <ul class="skills-list">
+                <li>Tech Support & Troubleshooting</li>
+                <li>Database Fundamentals</li>
+                <li>Basic Web Development (HTML/CSS)</li>
+                <li>IT Systems Navigation</li>
+            </ul>
+
+            <h3>Marketing, Communication & Languages</h3>
+            <ul class="skills-list">
+                <li>Social Media Management Basics</li>
+                <li>Online Research</li>
+                <li>Content Formatting</li>
+                <li>English, Bisaya, Filipino</li>
+            </ul>
+        </div>
+
+        <!-- EXPERIENCE & EDUCATION SECTION -->
+        <div class="section" id="experience">
+            <h2>Experience & Education</h2>
+            
+            <div class="timeline-item">
+                <h4>Administrative Intern</h4>
+                <span class="meta">DOLE-GIP Government Internship Program | May 2020 – August 2020</span>
+                <p>Provided comprehensive administrative support and data management within a government setting. Assisted in organizing physical and digital records, ensuring data accuracy and confidentiality. Demonstrated flexibility and strong communication skills while assisting with community inquiries and daily operational tasks.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h4>Bachelor of Science in Information Technology (BSIT)</h4>
+                <span class="meta">Surigao State College of Technology (SSCT) | 2019 – 2020</span>
+            </div>
+            
+            <div class="timeline-item">
+                <h4>IT Seminar Participant</h4>
+                <span class="meta">CARAGA PSITE CONGRESS, St. Paul University | March 8, 2019</span>
+                <p>Engaged in industry-relevant seminars focusing on current information technology trends, software advancements, and digital solutions.</p>
+            </div>
+        </div>
+
+        <!-- CONTACT SECTION -->
+        <div class="section" id="contact">
+            <h2>Get In Touch</h2>
+            <div class="contact-info">
+                <p>📍 <strong>Location:</strong> Brgy. Villa Pantinople, Basilisa, Dinagat Islands</p>
+                <p>📞 <strong>Phone:</strong> <a href="tel:09393237154">09393237154</a></p>
+                <p>✉️ <strong>Email:</strong> <a href="mailto:balacuit143@gmail.com">balacuit143@gmail.com</a></p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 Jayson L. Balacuit. Built with a blend of IT & VA skills.</p>
+    </div>
+
+</body>
+</html>
